@@ -1,0 +1,22 @@
+.wrap { padding-bottom: 2rem; }
+.title { margin: 0 0 1rem; font-size: 1.5rem; }
+.layout { display: grid; grid-template-columns: 1fr 320px; gap: 1.25rem; }
+.formSection { min-width: 0; }
+.block { background: var(--surface); padding: 1.25rem; border-radius: var(--radius); margin-bottom: 1rem; }
+.block h2 { margin: 0 0 1rem; }
+.grid { display: grid; grid-template-columns: 1fr; gap: 0.75rem; }
+.grid label { display: block; margin-bottom: 0.25rem; }
+.grid input { width: 100%; padding: 0.65rem 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.error { font-size: 0.8rem; color: var(--error); }
+.errorBlock { padding: 0.75rem; background: #fef2f2; color: var(--error); border-radius: var(--radius); margin-bottom: 1rem; }
+.placeBtn { width: 100%; padding: 0.9rem 1rem; background: var(--primary); color: white; border: none; border-radius: var(--radius); font-weight: 700; }
+.summary { background: var(--surface); padding: 1.25rem; border-radius: var(--radius); position: sticky; top: 80px; }
+
+@media (max-width: 768px) {
+  .layout { grid-template-columns: 1fr; }
+  .summary { position: static; }
+}
+.summary h2 { margin: 0 0 1rem; }
+.orderList { list-style: none; padding: 0; margin: 0 0 1rem; }
+.total { font-weight: 700; margin-top: 0.5rem; }
+.loading { text-align: center; padding: 2rem; color: var(--text-muted); }

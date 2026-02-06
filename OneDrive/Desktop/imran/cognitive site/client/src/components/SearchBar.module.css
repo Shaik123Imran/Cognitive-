@@ -1,0 +1,78 @@
+.wrap {
+  position: relative;
+  display: flex;
+  gap: 0.25rem;
+  width: 100%;
+}
+
+.input {
+  flex: 1;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.input:focus {
+  border-color: var(--primary);
+}
+
+.btn {
+  padding: 0.65rem 1rem;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  min-height: var(--tap);
+}
+
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-height: 320px;
+  overflow-y: auto;
+  z-index: 50;
+}
+
+.suggestionItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.75rem 0.75rem;
+  border: none;
+  background: none;
+  text-align: left;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.suggestionItem:hover {
+  background: var(--bg);
+}
+.suggestionItem img {
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.price {
+  margin-left: auto;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.loading {
+  position: absolute;
+  right: 4rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}

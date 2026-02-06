@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Wireless earbuds">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#2874F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="64" fill="#F6F7FB"/>
+  <path d="M160 142c0-44 36-80 80-80s80 36 80 80v112c0 44-36 80-80 80s-80-36-80-80V142Z" fill="url(#g)"/>
+  <rect x="188" y="134" width="104" height="168" rx="52" fill="#FFFFFF" opacity="0.22"/>
+  <path d="M338 224c0-40 32-72 72-72s72 32 72 72v56c0 40-32 72-72 72s-72-32-72-72v-56Z" fill="#2874F0"/>
+  <circle cx="410" cy="262" r="18" fill="#FFC107"/>
+  <path d="M126 330c0 66 54 120 120 120h44c66 0 120-54 120-120" fill="none" stroke="#00BFA6" stroke-width="16" stroke-linecap="round"/>
+</svg>

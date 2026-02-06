@@ -1,0 +1,8 @@
+.wrap { display: flex; min-height: 100vh; }
+.sidebar { width: 220px; background: var(--surface); border-right: 1px solid var(--border); padding: 1rem; }
+.sidebarTitle { margin: 0 0 1rem; font-size: 1.125rem; }
+.nav { display: flex; flex-direction: column; gap: 0.25rem; }
+.nav a { padding: 0.5rem 0.75rem; border-radius: var(--radius); color: var(--text); text-decoration: none; }
+.nav a:hover { background: var(--bg); }
+.nav a.active { background: var(--primary); color: white; }
+.main { flex: 1; padding: 1.5rem; overflow: auto; }

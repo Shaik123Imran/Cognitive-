@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Running shoes">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF6A00"/>
+      <stop offset="1" stop-color="#FFC107"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="64" fill="#FFF7ED"/>
+  <path d="M112 292c44 0 72-22 96-52l44-56 46 42c22 20 48 32 78 36l72 10c18 3 32 18 32 36v36c0 18-14 32-32 32H128c-26 0-48-20-48-46 0-22 14-40 32-44Z" fill="url(#g)"/>
+  <path d="M182 280h230" stroke="#1F2937" stroke-width="10" stroke-linecap="round" opacity="0.35"/>
+  <path d="M222 246l22-28M264 262l22-28M306 276l22-28" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.9"/>
+  <path d="M96 376h344" stroke="#111827" stroke-width="16" stroke-linecap="round" opacity="0.25"/>
+  <circle cx="148" cy="300" r="16" fill="#2874F0"/>
+</svg>

@@ -1,0 +1,35 @@
+.wrap { max-width: 1200px; }
+.title { margin: 0 0 1rem; font-size: 1.5rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+.card { background: var(--surface); padding: 1rem; border-radius: var(--radius); box-shadow: var(--shadow); }
+.card h3 { margin: 0 0 0.5rem; font-size: 0.9rem; color: var(--text-muted); }
+.card .number { font-size: 1.5rem; font-weight: 700; margin: 0; }
+.card a { font-size: 0.9rem; }
+.btnPrimary { padding: 0.5rem 1rem; background: var(--primary); color: white; border: none; border-radius: var(--radius); margin-bottom: 1rem; }
+.btnDanger { color: var(--error); margin-left: 0.5rem; }
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.table th, .table td { padding: 0.5rem 0.75rem; text-align: left; border-bottom: 1px solid var(--border); }
+.table th { font-weight: 600; background: var(--bg); }
+.mono { font-family: monospace; font-size: 0.85rem; }
+.modal { background: var(--surface); padding: 1.5rem; border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 1rem; max-width: 480px; }
+.modal h3 { margin: 0 0 1rem; }
+.modal label { display: block; margin-bottom: 0.75rem; }
+.modal input, .modal textarea { width: 100%; padding: 0.5rem; border: 1px solid var(--border); border-radius: var(--radius); }
+.modalActions { display: flex; gap: 0.75rem; margin-top: 1rem; }
+.section { margin-bottom: 2rem; }
+.section h2 { font-size: 1.125rem; margin: 0 0 0.75rem; }
+.section ul { margin: 0; padding-left: 1.25rem; }
+.section li { margin: 0.25rem 0; }
+
+.filterRow { display: grid; grid-template-columns: repeat(4, minmax(160px, 1fr)) auto; gap: 0.75rem; align-items: end; }
+.filterItem { display: block; font-size: 0.9rem; color: var(--text-muted); }
+.filterItem input { width: 100%; padding: 0.5rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text); }
+.hint { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--text-muted); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.muted { margin: 0.5rem 0 0; color: var(--text-muted); font-size: 0.9rem; }
+
+@media (max-width: 900px) {
+  .grid2 { grid-template-columns: 1fr; }
+  .filterRow { grid-template-columns: 1fr; }
+}

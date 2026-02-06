@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Leather wallet">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="64" fill="#F7F5FF"/>
+  <rect x="92" y="160" width="328" height="208" rx="36" fill="url(#g)"/>
+  <rect x="124" y="194" width="264" height="140" rx="28" fill="#FFFFFF" opacity="0.14"/>
+  <path d="M332 232h96v64h-96c-18 0-32-14-32-32s14-32 32-32Z" fill="#2874F0"/>
+  <circle cx="394" cy="264" r="14" fill="#FFC107"/>
+  <path d="M140 236h120" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.85"/>
+  <path d="M140 274h160" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity="0.55"/>
+</svg>

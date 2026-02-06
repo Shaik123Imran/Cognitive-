@@ -1,0 +1,28 @@
+.footer {
+  margin-top: auto;
+  background: linear-gradient(90deg, #111827 0%, #1f2937 50%, #020617 100%);
+  border-top: 1px solid rgba(15, 23, 42, 0.8);
+  padding: 1.5rem 1rem;
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+.links a {
+  color: #e5e7eb;
+}
+
+.copy {
+  font-size: 0.875rem;
+  color: #9ca3af;
+  margin: 0;
+}
